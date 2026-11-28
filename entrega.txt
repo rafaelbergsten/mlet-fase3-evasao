@@ -2,4 +2,4 @@ Prova Substitutiva - Fase 3 - Machine Learning Engineering
 
 Repositório GitHub: https://github.com/rafaelbergsten/mlet-fase3-evasao
 Aplicação no Streamlit: https://mlet-fase3-evasao-ygtgwayrwp6duewmwqgklc.streamlit.app/
-Vídeo: (preencher)
+Vídeo: https://drive.google.com/file/d/1we0pcik_4SAjYILuXSFm6Uq8mfcNT-t0/view?usp=sharing
